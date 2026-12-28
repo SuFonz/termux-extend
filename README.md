@@ -6,11 +6,9 @@ The fork adds, on top of upstream: `108f11d5` (*rendering optimization*), a **ki
 
 > Not an official Termux release. Report fork-specific issues here, not upstream.
 
-## Difference
+## Showcase
 
-![](./resources/termux-extend-scroll.gif)
-
-![](./resources/termux-extend-kitty.gif)
+![Termux Extend showcase](./resources/termux-extend-showcase.png)
 
 ## What's new
 
